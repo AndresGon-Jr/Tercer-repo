@@ -1,0 +1,2 @@
+Hola me llamo andres y este es un repo local yquiero subirlo a un repo remoto
+como seria git hub
