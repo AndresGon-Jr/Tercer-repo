@@ -1,2 +1,3 @@
 Crendo texto desde git bash
 Porque asi somos nosotros
+La programacion requiere mucha logica
