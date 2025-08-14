@@ -1,0 +1,1 @@
+Crendo texto desde git bash
